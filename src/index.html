@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Watchlist Pro</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Watchlist Pro</h1>
+    <p class="tagline">
+      Keep track of the stocks and ETFs you're watching. Add a company and its ticker symbol, edit them anytime, and remove them when you're done.
+    </p>
+  </header>
+
+  <main>
+    <section class="add-box">
+      <h2>Add a stock</h2>
+
+      <div class="field">
+        <label for="title-input">Company name</label>
+        <input type="text" id="title-input" placeholder="e.g. Apple">
+      </div>
+
+      <div class="field">
+        <label for="ticker-input">Ticker symbol</label>
+        <input type="text" id="ticker-input" placeholder="e.g. AAPL" maxlength="10">
+      </div>
+
+      <button class="add-btn" onclick="addItem()">Add to watchlist</button>
+    </section>
+
+    <section class="watchlist">
+      <h2>Your watchlist</h2>
+      <ul id="item-list"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>Watchlist Pro &copy; 2026 Easton Belmont</p>
+  </footer>
+  
+  <script src="app.js"></script>
+</body>
+</html>
